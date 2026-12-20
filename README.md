@@ -5,7 +5,7 @@
 Luke Allen, Hampus Holmer, and Simon Wigley  
 [*The Lancet Global Health*, 9(11), e1528–e1538 (2021)](https://doi.org/10.1016/S2214-109X(21)00359-4)
 
-This repository contains the datasets and replication code for the regression analyses in the article above[cite: 2].
+This repository contains the datasets and replication code for the regression analyses in the article above.
 
 **Last updated:** 1 August 2021
 
@@ -19,7 +19,7 @@ This repository contains the datasets and replication code for the regression an
 | `ncd_imp_data.dta` | `.dta` | Panel dataset used for all regression models and the lasso analysis. |
 | `ncd_imp_code.do` | `.do` | Stata script reproducing the main regression and remaining results. |
 | `NCD_imp_rcode.txt` | `.txt` | R code for multiplicative interaction models (`interflex`) and the lasso procedure (`glmmLasso`). |
-| `LICENSE` | — | Repository license terms. |[cite: 2]
+| `LICENSE` | — | Creative Commons CC0 1.0 Universal public-domain dedication. |
 
 ## Data & Replication Notes
 
@@ -28,9 +28,17 @@ This repository contains the datasets and replication code for the regression an
 
 ## Citation & License
 
-When using the code and/or data, please cite the article below and consult `LICENSE` for reuse terms[cite: 2].
+This repository is dedicated to the public domain under **CC0 1.0 Universal** (see `LICENSE`). As a matter of academic practice, please cite the article below when using the code or data:
 
 ```bibtex
 @article{allen2021implementation,
   title   = {Implementation of non-communicable disease policies from 2015 to 2020: a geopolitical analysis of 194 countries},
-  author  = {Allen, Luke and Hol
+  author  = {Allen, Luke and Holmer, Hampus and Wigley, Simon},
+  journal = {The Lancet Global Health},
+  volume  = {9},
+  number  = {11},
+  pages   = {e1528--e1538},
+  year    = {2021},
+  doi     = {10.1016/S2214-109X(21)00359-4}
+}
+```
