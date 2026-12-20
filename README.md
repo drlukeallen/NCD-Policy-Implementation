@@ -5,9 +5,9 @@
 Luke Allen, Hampus Holmer, and Simon Wigley  
 [*The Lancet Global Health*, 9(11), e1528–e1538 (2021)](https://doi.org/10.1016/S2214-109X(21)00359-4)
 
-This repository contains the datasets and replication code for the regression analyses in the article above.
+This repository contains the datasets and replication code for the regression analyses in the article above[cite: 2].
 
-**Last updated:** 1 August 2021
+**Last updated:** 1 August 2021[cite: 2]
 
 ## Repository Contents
 
@@ -19,7 +19,7 @@ This repository contains the datasets and replication code for the regression an
 | `ncd_imp_data.dta` | `.dta` | Panel dataset used for all regression models and the lasso analysis. |
 | `ncd_imp_code.do` | `.do` | Stata script reproducing the main regression and remaining results. |
 | `NCD_imp_rcode.txt` | `.txt` | R code for multiplicative interaction models (`interflex`) and the lasso procedure (`glmmLasso`). |
-| `LICENSE` | — | Creative Commons CC0 1.0 Universal public-domain dedication. |
+| `LICENSE` | — | Creative Commons Attribution 4.0 International (CC BY 4.0) license. |[cite: 2, 5]
 
 ## Data & Replication Notes
 
@@ -28,7 +28,7 @@ This repository contains the datasets and replication code for the regression an
 
 ## Citation & License
 
-This repository is dedicated to the public domain under **CC0 1.0 Universal** (see `LICENSE`). As a matter of academic practice, please cite the article below when using the code or data:
+This repository is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** (see `LICENSE`), matching the open-access license of the published article[cite: 5]. You may use, distribute, and reproduce the data and code in any medium, provided the original article below is properly cited[cite: 5]:
 
 ```bibtex
 @article{allen2021implementation,
